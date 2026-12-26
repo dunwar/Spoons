@@ -1,0 +1,79 @@
+[
+  {
+    "Constant": [],
+    "Constructor": [],
+    "Deprecated": [],
+    "Field": [],
+    "Function": [],
+    "Method": [
+      {
+        "def": "PptxToolkit:bindHotkeys(mapping)",
+        "desc": "Binds hotkeys for PptxToolkit. Supported keys:\n * finderSelection - compress/merge the .pptx file(s) selected in Finder",
+        "doc": "Binds hotkeys for PptxToolkit. Supported keys:\n * finderSelection - compress/merge the .pptx file(s) selected in Finder",
+        "name": "bindHotkeys",
+        "notes": [],
+        "parameters": [],
+        "returns": [],
+        "signature": "PptxToolkit:bindHotkeys(mapping)",
+        "stripped_doc": "Binds hotkeys for PptxToolkit. Supported keys:\n * finderSelection - compress/merge the .pptx file(s) selected in Finder",
+        "type": "Method"
+      },
+      {
+        "def": "PptxToolkit:compress(file)",
+        "desc": "Compress the .pptx deck at `file`, writing `<name>-small.pptx` next to it.",
+        "doc": "Compress the .pptx deck at `file`, writing `<name>-small.pptx` next to it. Embedded images are downscaled and re-encoded locally; layout, text and slide order are untouched.",
+        "name": "compress",
+        "notes": [],
+        "parameters": [],
+        "returns": [],
+        "signature": "PptxToolkit:compress(file)",
+        "stripped_doc": "Compress the .pptx deck at `file`, writing `<name>-small.pptx` next to it.",
+        "type": "Method"
+      },
+      {
+        "def": "PptxToolkit:finderSelection()",
+        "desc": "Compress the single .pptx selected in Finder, or merge the selected .pptx decks when two or more are selected.",
+        "doc": "Compress the single .pptx selected in Finder, or merge the selected .pptx decks when two or more are selected.",
+        "name": "finderSelection",
+        "notes": [],
+        "parameters": [],
+        "returns": [],
+        "signature": "PptxToolkit:finderSelection()",
+        "stripped_doc": "Compress the single .pptx selected in Finder, or merge the selected .pptx decks when two or more are selected.",
+        "type": "Method"
+      },
+      {
+        "def": "PptxToolkit:merge(files)",
+        "desc": "Merge the .pptx decks in the `files` table, in order, writing `combined.pptx` next to the first deck.",
+        "doc": "Merge the .pptx decks in the `files` table, in order, writing `combined.pptx` next to the first deck. The first deck provides the theme, slide size and master layouts.",
+        "name": "merge",
+        "notes": [],
+        "parameters": [],
+        "returns": [],
+        "signature": "PptxToolkit:merge(files)",
+        "stripped_doc": "Merge the .pptx decks in the `files` table, in order, writing `combined.pptx` next to the first deck.",
+        "type": "Method"
+      }
+    ],
+    "Variable": [
+      {
+        "def": "PptxToolkit.command",
+        "desc": "Path to the pptx-toolkit executable.",
+        "doc": "Path to the pptx-toolkit executable. Defaults to searching common install locations; set this if `pip install pptx-toolkit` put it somewhere else.",
+        "name": "command",
+        "notes": [],
+        "parameters": [],
+        "returns": [],
+        "signature": "PptxToolkit.command",
+        "stripped_doc": "Path to the pptx-toolkit executable.",
+        "type": "Variable"
+      }
+    ],
+    "desc": "Merge several PowerPoint (.pptx) decks into one, or compress a deck by shrinking its embedded images, from Hammerspoon. Processing is fully local via the pptx-toolkit CLI (`pip install pptx-toolkit`); files are never uploaded. The same tools run in the browser at [https://aippt.org/merge-ppt](https://aippt.org/merge-ppt) and [https://aippt.org/compress-ppt](https://aippt.org/compress-ppt).\n\nDownload: [https://github.com/Hammerspoon/Spoons/raw/master/Spoons/PptxToolkit.spoon.zip](https://github.com/Hammerspoon/Spoons/raw/master/Spoons/PptxToolkit.spoon.zip)",
+    "doc": "Merge several PowerPoint (.pptx) decks into one, or compress a deck by shrinking its embedded images, from Hammerspoon.",
+    "items": [],
+    "name": "PptxToolkit",
+    "submodules": [],
+    "type": "Module"
+  }
+]
